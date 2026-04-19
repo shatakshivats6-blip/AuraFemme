@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Femme - Where Style Meets Soul</title>
+  <meta name="description" content="Aura Femme - Premium women's fashion, beauty, and lifestyle destination.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ======================== NAVIGATION ======================== -->
+  <nav class="nav" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">AURA FEMME</a>
+      <ul class="nav-links">
+        <li><a href="#new-arrivals">New Arrivals</a></li>
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#categories">Accessories</a></li>
+        <li><a href="#beauty">Beauty</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#" class="nav-action">Search</a>
+        <a href="#" class="nav-action">Account</a>
+        <a href="#" class="nav-action">Bag (0)</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======================== HERO SECTION ======================== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="assets/hero.jpg" alt="The Ethereal Collection - Woman in flowing linen dress on a sun-drenched coastline" class="hero-img">
+    </div>
+    <div class="hero-content">
+      <h1 class="hero-title">The Ethereal Collection</h1>
+      <p class="hero-subtitle">Where linen whispers against sun-warmed skin and the horizon blurs between sea and sky. Discover pieces designed for the woman who moves with grace through every golden hour.</p>
+      <a href="#collection" class="btn btn-primary">Explore the Edit</a>
+    </div>
+  </section>
+
+  <!-- ======================== MANIFESTO SECTION ======================== -->
+  <section class="manifesto-section" id="manifesto">
+    <div class="manifesto-bg"></div>
+    <div class="liquid-text-container" id="liquidContainer">
+      <p class="manifesto-text">We believe that fashion is not merely what you wear, but how you inhabit the world. Every thread tells a story of intention, every silhouette honors the architecture of the feminine form. We create for the woman who understands that true luxury lies not in excess, but in the quiet confidence of pieces that feel like a second skin. This is not just clothing. This is a philosophy woven in silk, structured in wool, and finished with the kind of detail that only reveals itself to those who look closely. Welcome to Aura Femme.</p>
+    </div>
+  </section>
+
+  <!-- ======================== EDITORIAL SPREAD ======================== -->
+  <section class="lookbook-section" id="collection">
+    <div class="lookbook-container">
+      <div class="lookbook-text">
+        <span class="section-label">Spring / Summer 2026</span>
+        <h2 class="lookbook-title">The Lookbook</h2>
+        <p class="lookbook-desc">This season, we explore the tension between structure and fluidity. Tailored blazers meet draped silks. Sharp shoulders soften into flowing lines. Each piece is designed to transition seamlessly from boardroom to gallery opening, from morning coffee to midnight champagne.</p>
+        <a href="#" class="lookbook-link">View Lookbook <span class="arrow">&rarr;</span></a>
+      </div>
+      <div class="lookbook-visual">
+        <div class="iris-reveal-wrapper">
+          <svg class="iris-svg" width="0" height="0" style="position:absolute;">
+            <defs>
+              <mask id="iris-mask" maskUnits="objectBoundingBox" maskContentUnits="objectBoundingBox">
+                <path id="iris-path" d="M0.5,0.5" fill="white" transform="scale(0)" />
+              </mask>
+            </defs>
+          </svg>
+          <img src="assets/lookbook.jpg" alt="Model in tailored navy blazer and cream trousers against brutalist architecture" class="iris-image" style="position:absolute;width:100%;height:100%;object-fit:cover;mask:url(#iris-mask);-webkit-mask:url(#iris-mask);">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FEATURED CATEGORIES ======================== -->
+  <section class="categories-section" id="categories">
+    <div class="categories-container">
+      <div class="categories-header">
+        <span class="section-label">Shop by Category</span>
+        <h2 class="categories-title">Curated for You</h2>
+      </div>
+      <div class="categories-grid">
+        <div class="parallax-card">
+          <div class="parallax-image-wrapper">
+            <img src="assets/cat-dresses.jpg" alt="Elegant dresses for every occasion" class="parallax-img">
+          </div>
+          <div class="parallax-title">Dresses</div>
+        </div>
+        <div class="parallax-card">
+          <div class="parallax-image-wrapper">
+            <img src="assets/cat-shoes.jpg" alt="Designer shoes and heels" class="parallax-img">
+          </div>
+          <div class="parallax-title">Shoes</div>
+        </div>
+        <div class="parallax-card">
+          <div class="parallax-image-wrapper">
+            <img src="assets/cat-beauty.jpg" alt="Luxury beauty and skincare" class="parallax-img">
+          </div>
+          <div class="parallax-title">Beauty</div>
+        </div>
+        <div class="parallax-card">
+          <div class="parallax-image-wrapper">
+            <img src="assets/cat-accessories.jpg" alt="Designer accessories and sunglasses" class="parallax-img">
+          </div>
+          <div class="parallax-title">Accessories</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== BRAND STATEMENT ======================== -->
+  <section class="brand-statement" id="brand">
+    <div class="wave-text-container" id="waveText">Where Style Meets Soul.</div>
+  </section>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <h4 class="footer-heading">Newsletter</h4>
+        <p class="footer-text">Be the first to know about new collections, exclusive offers, and styling inspiration.</p>
+        <form class="newsletter-form" onsubmit="return false;">
+          <input type="email" placeholder="Your email address" class="newsletter-input" required>
+          <button type="submit" class="newsletter-btn">Subscribe</button>
+        </form>
+      </div>
+      <div class="footer-column">
+        <h4 class="footer-heading">Customer Care</h4>
+        <ul class="footer-links">
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Shipping &amp; Returns</a></li>
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Track Your Order</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4 class="footer-heading">The Brand</h4>
+        <ul class="footer-links">
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Affiliates</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4 class="footer-heading">Follow Us</h4>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram">Instagram</a>
+          <a href="#" class="social-link" aria-label="Pinterest">Pinterest</a>
+          <a href="#" class="social-link" aria-label="TikTok">TikTok</a>
+          <a href="#" class="social-link" aria-label="YouTube">YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Aura Femme. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- External JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
